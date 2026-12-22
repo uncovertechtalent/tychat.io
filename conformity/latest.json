@@ -223,10 +223,18 @@
    "overall": "pass",
    "findings_open": 0,
    "warnings": 0
+  },
+  {
+   "ts": "2026-12-22T19:49:37Z",
+   "trigger": "push",
+   "sha": "ad2033336b3bb208851ed140d166cd2e7baf6fd4",
+   "overall": "pass",
+   "findings_open": 0,
+   "warnings": 0
   }
  ],
  "findings": [],
- "last_run": "2026-12-21T15:49:51Z",
+ "last_run": "2026-12-22T19:49:37Z",
  "overall": "pass",
  "requirement_states": {
   "CC-4.1": {
@@ -410,6 +418,6 @@
    "mark": "M"
   }
  },
- "site_commit": "1eaa30123592571d391ed4c0fe22f96029874a87",
+ "site_commit": "ad2033336b3bb208851ed140d166cd2e7baf6fd4",
  "site": "tychat.io"
 }

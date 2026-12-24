@@ -56,7 +56,7 @@ The articles under "Running agents" are on the web only for now; a GitHub copy i
 
 ## Legal
 
-- [Impressum](https://tychat.io/impressum/): provider and person responsible for the content, Stefan Coetzee
+- [Impressum](https://tychat.io/impressum/): provider and person responsible for the content, Stephanus (Stefan) Coetzee
 - [Privacy notice](https://tychat.io/privacy/): what the host processes when you open a page, the recipients, how long data is kept, and your rights
 
 ## Author
